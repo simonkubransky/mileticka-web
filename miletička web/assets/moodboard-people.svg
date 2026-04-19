@@ -1,0 +1,11 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#0A0A0A"/>
+  <rect x="74" y="64" width="752" height="1072" rx="42" fill="#181818"/>
+  <rect x="112" y="104" width="676" height="988" rx="28" fill="#262626"/>
+  <circle cx="450" cy="430" r="208" fill="#34322F"/>
+  <circle cx="450" cy="372" r="118" fill="#D9D0D5"/>
+  <path d="M250 846C250 716.213 355.213 611 485 611H415C544.787 611 650 716.213 650 846V925H250V846Z" fill="#F3F1F0"/>
+  <path d="M215 928H685" stroke="#FF368D" stroke-width="18" stroke-linecap="round"/>
+  <path d="M275 972H625" stroke="#F0E10A" stroke-width="12" stroke-linecap="round"/>
+  <text x="450" y="1070" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="middle">MOODBOARD / ĽUDIA / CHARAKTER</text>
+</svg>

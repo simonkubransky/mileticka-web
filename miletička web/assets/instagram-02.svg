@@ -1,0 +1,16 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="42" fill="#F4EEE4"/>
+  <rect x="58" y="58" width="524" height="524" rx="30" fill="#FFFCF6"/>
+  <rect x="94" y="96" width="452" height="214" rx="24" fill="#111111"/>
+  <circle cx="172" cy="202" r="54" fill="#AA5A39"/>
+  <circle cx="318" cy="202" r="54" fill="#F6F2EA"/>
+  <circle cx="464" cy="202" r="54" fill="#1F4F41"/>
+  <rect x="94" y="338" width="202" height="188" rx="22" fill="#EFE7DB"/>
+  <rect x="344" y="338" width="202" height="188" rx="22" fill="#EFE7DB"/>
+  <path d="M130 392H259" stroke="#111111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M130 426H226" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M378 392H511" stroke="#111111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M378 426H486" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M110 548C186 520 262 508 340 512C414 516 481 529 534 554" stroke="#1F4F41" stroke-width="6" stroke-linecap="round"/>
+  <text x="96" y="606" fill="#111111" font-family="Arial, sans-serif" font-size="28" font-weight="700">placeholder post / mestské chute</text>
+</svg>

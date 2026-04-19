@@ -1,0 +1,12 @@
+<svg width="1400" height="780" viewBox="0 0 1400 780" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="780" fill="#0A0A0A"/>
+  <rect x="62" y="58" width="1276" height="664" rx="34" fill="#141414"/>
+  <rect x="114" y="114" width="1172" height="552" rx="24" fill="#F3F1F0"/>
+  <circle cx="398" cy="344" r="112" fill="#D9D0D5"/>
+  <circle cx="702" cy="320" r="112" fill="#D9D0D5"/>
+  <circle cx="1008" cy="344" r="112" fill="#D9D0D5"/>
+  <path d="M114 540C240 468 374 432 514 432C676 432 818 475 956 534C1052 575 1158 604 1286 604" stroke="#34322F" stroke-width="18" stroke-linecap="round"/>
+  <path d="M314 198C264 254 236 332 230 410" stroke="#FF368D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M1094 188C1138 250 1164 320 1174 406" stroke="#F0E10A" stroke-width="16" stroke-linecap="round"/>
+  <text x="700" y="694" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle">MOODBOARD / STÔL / JEDLO / ĽUDIA</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#050505"/>
+  <rect x="70" y="74" width="760" height="752" rx="36" fill="#1C1C1C"/>
+  <rect x="112" y="112" width="676" height="676" rx="24" fill="#34322F"/>
+  <path d="M112 250H788" stroke="#D9D0D5" stroke-width="12" stroke-linecap="round" stroke-dasharray="16 18"/>
+  <path d="M112 330C214 310 308 316 392 364C462 404 522 470 606 504C660 526 720 536 788 530V788H112V330Z" fill="#222222"/>
+  <circle cx="260" cy="692" r="68" fill="#F0E10A"/>
+  <circle cx="398" cy="708" r="68" fill="#F0E10A"/>
+  <circle cx="536" cy="692" r="68" fill="#F0E10A"/>
+  <circle cx="674" cy="708" r="68" fill="#F0E10A"/>
+  <path d="M530 278C568 244 618 228 668 234C698 238 726 252 728 282C730 316 702 338 674 348C618 370 550 356 516 316C504 302 506 288 530 278Z" fill="#F3F1F0"/>
+  <path d="M568 344V524" stroke="#F3F1F0" stroke-width="22" stroke-linecap="round"/>
+  <text x="450" y="860" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="36" font-weight="700" text-anchor="middle">MOODBOARD / TRH / OVOCIE / ATMOSFÉRA</text>
+</svg>

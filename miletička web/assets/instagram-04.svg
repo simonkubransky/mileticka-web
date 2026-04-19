@@ -1,0 +1,12 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="42" fill="#F6F2EA"/>
+  <rect x="56" y="56" width="528" height="528" rx="32" fill="#111111"/>
+  <path d="M56 240C135 192 208 168 286 168C364 168 429 193 488 226C526 246 556 260 584 257V584H56V240Z" fill="#1F4F41"/>
+  <path d="M56 308C138 268 224 250 307 255C387 260 462 286 523 324C545 338 564 346 584 345V584H56V308Z" fill="#AA5A39"/>
+  <rect x="102" y="366" width="438" height="146" rx="24" fill="#FFF8EE"/>
+  <path d="M136 418H324" stroke="#111111" stroke-width="8" stroke-linecap="round"/>
+  <path d="M136 454H483" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M455 156L499 122L514 170" stroke="#FFF8EE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 548C208 520 309 511 406 520C453 524 495 531 530 542" stroke="#FFF8EE" stroke-width="6" stroke-linecap="round"/>
+  <text x="98" y="604" fill="#FFF8EE" font-family="Arial, sans-serif" font-size="28" font-weight="700">placeholder post / podvečerný vibe</text>
+</svg>

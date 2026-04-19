@@ -1,0 +1,16 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="42" fill="#EFE7DB"/>
+  <circle cx="502" cy="132" r="86" fill="#AA5A39" fill-opacity="0.16"/>
+  <rect x="52" y="74" width="536" height="492" rx="28" fill="#FFFDF8"/>
+  <rect x="92" y="120" width="456" height="196" rx="24" fill="#1F4F41"/>
+  <path d="M92 262C157 223 222 202 287 202C352 202 414 222 474 259C494 271 519 289 548 289V316H92V262Z" fill="#D9B89E"/>
+  <path d="M92 307C154 273 236 259 306 263C378 267 448 292 512 327C525 334 536 340 548 340V316H92V307Z" fill="#AA5A39"/>
+  <rect x="92" y="350" width="210" height="136" rx="20" fill="#EFE7DB"/>
+  <rect x="326" y="350" width="222" height="136" rx="20" fill="#EFE7DB"/>
+  <path d="M128 398H267" stroke="#111111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M128 431H224" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M356 398H496" stroke="#111111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M356 431H470" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M89 561C170 529 254 511 338 511C411 511 484 525 551 554" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <text x="96" y="602" fill="#111111" font-family="Arial, sans-serif" font-size="28" font-weight="700">placeholder post / ranný trh</text>
+</svg>

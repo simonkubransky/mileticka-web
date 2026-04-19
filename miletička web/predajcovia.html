@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naši predajcovia | Miletička.sk</title>
+    <meta
+      name="description"
+      content="Naši predajcovia na Miletičke. Mená a fotky predajcov a značiek, ktoré tvoria charakter trhoviska."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Kalam:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="subpage">
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="./index.html" aria-label="Miletička domov">Miletička</a>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Otvoriť menu"
+          >
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="site-nav" id="site-nav" aria-label="Hlavné menu">
+            <a href="./index.html#o-nas">O nás</a>
+            <a href="./index.html#aktuality">Aktuality</a>
+            <a href="./index.html#podujatia">Podujatia</a>
+            <a href="./predajcovia.html">Naši predajcovia</a>
+            <a href="./merch.html">Merch</a>
+            <a class="tray-cta tray-cta-nav" href="./index.html#registracia" aria-label="Zaregistrovať svoj stánok">
+              <img src="./assets/tray-register-stall.png" alt="Zaregistrujte svoj stánok" />
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="subpage-main">
+        <section class="section vendors-section">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Naši predajcovia</p>
+              <h1 class="subpage-title">NAŠI PREDAJCOVIA</h1>
+            </div>
+
+            <div class="vendors-grid">
+              <article class="vendor-card reveal">
+                <img class="vendor-photo" src="./assets/vendor-janka.png" alt="Janka" />
+                <h2>Janka</h2>
+              </article>
+              <article class="vendor-card reveal">
+                <img class="vendor-photo" src="./assets/vendor-janko.png" alt="Janko" />
+                <h2>Janko</h2>
+              </article>
+              <article class="vendor-card reveal">
+                <img class="vendor-photo" src="./assets/vendor-marta.png" alt="Marta" />
+                <h2>Marta</h2>
+              </article>
+              <article class="vendor-card reveal">
+                <img class="vendor-photo" src="./assets/vendor-zita-petra.png" alt="Zita a Petra" />
+                <h2>Zita a Petra</h2>
+              </article>
+              <article class="vendor-card reveal">
+                <img class="vendor-photo" src="./assets/vendor-peter-lidka.png" alt="Peter a Lidka" />
+                <h2>Peter a Lidka</h2>
+              </article>
+              <article class="vendor-card reveal">
+                <img class="vendor-photo" src="./assets/vendor-ondrej.png" alt="Ondrej" />
+                <h2>Ondrej</h2>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-layout">
+          <div>
+            <a class="brand footer-brand" href="./index.html">Miletička.sk</a>
+            <p>Ikonické bratislavské trhovisko s novou energiou.</p>
+          </div>
+          <div class="footer-links">
+            <a href="./index.html#o-nas">O nás</a>
+            <a href="./index.html#aktuality">Aktuality</a>
+            <a href="./index.html#podujatia">Podujatia</a>
+            <a href="./predajcovia.html">Naši predajcovia</a>
+            <a href="./merch.html">Merch</a>
+            <a href="./index.html#registracia">Registrácia stánku</a>
+            <a href="https://instagram.com" target="_blank" rel="noreferrer"
+              >Instagram</a
+            >
+            <a href="mailto:info@mileticka.sk">Kontakt</a>
+          </div>
+          <p class="footer-copy">© <span id="year"></span> Miletička.sk</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

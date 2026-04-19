@@ -1,0 +1,16 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="42" fill="#F5EFE5"/>
+  <rect x="56" y="56" width="528" height="528" rx="30" fill="#FFFDF8"/>
+  <rect x="92" y="92" width="456" height="220" rx="22" fill="#111111"/>
+  <path d="M124 126H516" stroke="#FFF8EE" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 14"/>
+  <path d="M124 172H416" stroke="#FFF8EE" stroke-width="12" stroke-linecap="round"/>
+  <path d="M124 214H480" stroke="#1F4F41" stroke-width="12" stroke-linecap="round"/>
+  <path d="M124 256H372" stroke="#AA5A39" stroke-width="12" stroke-linecap="round"/>
+  <rect x="92" y="344" width="456" height="156" rx="22" fill="#EFE7DB"/>
+  <path d="M128 394H328" stroke="#111111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M128 430H488" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M128 462H442" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M486 350L517 370L492 392" stroke="#AA5A39" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M111 530C188 510 266 504 346 508C413 511 475 520 526 538" stroke="#1F4F41" stroke-width="6" stroke-linecap="round"/>
+  <text x="96" y="606" fill="#111111" font-family="Arial, sans-serif" font-size="28" font-weight="700">placeholder post / detail Miletičky</text>
+</svg>

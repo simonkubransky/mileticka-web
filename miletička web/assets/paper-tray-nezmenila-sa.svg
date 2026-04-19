@@ -1,0 +1,60 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="trayOuter" x1="450" y1="24" x2="450" y2="1176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FAFAF8"/>
+      <stop offset="0.5" stop-color="#F0F0ED"/>
+      <stop offset="1" stop-color="#E9E9E6"/>
+    </linearGradient>
+    <linearGradient id="trayInner" x1="450" y1="150" x2="450" y2="1050" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2F2F0"/>
+      <stop offset="1" stop-color="#E4E4E1"/>
+    </linearGradient>
+    <linearGradient id="sideShade" x1="180" y1="600" x2="278" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DADAD7"/>
+      <stop offset="1" stop-color="#F8F8F6"/>
+    </linearGradient>
+    <linearGradient id="sideShadeRight" x1="720" y1="600" x2="622" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DADAD7"/>
+      <stop offset="1" stop-color="#F8F8F6"/>
+    </linearGradient>
+    <linearGradient id="topShade" x1="450" y1="70" x2="450" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DEDEDA"/>
+      <stop offset="1" stop-color="#F9F9F7"/>
+    </linearGradient>
+    <linearGradient id="bottomShade" x1="450" y1="1128" x2="450" y2="1022" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DEDEDA"/>
+      <stop offset="1" stop-color="#F9F9F7"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="900" height="1200" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feOffset dy="20"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.07 0 0 0 0 0.07 0 0 0 0 0.07 0 0 0 0.16 0"/>
+      <feBlend in2="SourceGraphic" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="90" y="24" width="720" height="1128" rx="92" fill="url(#trayOuter)"/>
+    <rect x="120" y="56" width="660" height="1064" rx="78" fill="#F7F7F4"/>
+    <path d="M180 70C180 58.9543 188.954 50 200 50H700C711.046 50 720 58.9543 720 70V180C720 235.228 675.228 280 620 280H280C224.772 280 180 235.228 180 180V70Z" fill="url(#topShade)"/>
+    <path d="M180 1130C180 1141.05 188.954 1150 200 1150H700C711.046 1150 720 1141.05 720 1130V1020C720 964.772 675.228 920 620 920H280C224.772 920 180 964.772 180 1020V1130Z" fill="url(#bottomShade)"/>
+    <path d="M180 180C124.772 180 80 224.772 80 280V896C80 951.228 124.772 996 180 996H278V180H180Z" fill="url(#sideShade)"/>
+    <path d="M720 180C775.228 180 820 224.772 820 280V896C820 951.228 775.228 996 720 996H622V180H720Z" fill="url(#sideShadeRight)"/>
+    <path d="M180 180L278 278" stroke="#DDDDDA" stroke-width="18" stroke-linecap="round"/>
+    <path d="M220 148L316 244" stroke="#E5E5E2" stroke-width="14" stroke-linecap="round"/>
+    <path d="M720 180L622 278" stroke="#DDDDDA" stroke-width="18" stroke-linecap="round"/>
+    <path d="M680 148L584 244" stroke="#E5E5E2" stroke-width="14" stroke-linecap="round"/>
+    <path d="M180 1020L278 922" stroke="#DDDDDA" stroke-width="18" stroke-linecap="round"/>
+    <path d="M220 1052L316 956" stroke="#E5E5E2" stroke-width="14" stroke-linecap="round"/>
+    <path d="M720 1020L622 922" stroke="#DDDDDA" stroke-width="18" stroke-linecap="round"/>
+    <path d="M680 1052L584 956" stroke="#E5E5E2" stroke-width="14" stroke-linecap="round"/>
+    <rect x="278" y="180" width="344" height="840" rx="28" fill="url(#trayInner)"/>
+    <rect x="292" y="194" width="316" height="812" rx="22" stroke="#D9D9D6" stroke-width="4"/>
+    <path d="M278 180H622" stroke="#EBEBE8" stroke-width="10"/>
+    <path d="M278 1020H622" stroke="#DBDBD8" stroke-width="10"/>
+    <path d="M278 180V1020" stroke="#EBEBE8" stroke-width="10"/>
+    <path d="M622 180V1020" stroke="#DCDCD9" stroke-width="10"/>
+    <text x="450" y="528" fill="#111111" font-family="Arial, sans-serif" font-size="86" font-weight="900" text-anchor="middle">NEZMENILA</text>
+    <text x="450" y="632" fill="#111111" font-family="Arial, sans-serif" font-size="86" font-weight="900" text-anchor="middle">SA</text>
+    <path d="M306 694C364 716 538 716 594 694" stroke="#111111" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

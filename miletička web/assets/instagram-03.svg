@@ -1,0 +1,15 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="42" fill="#EFE7DB"/>
+  <rect x="62" y="62" width="516" height="516" rx="28" fill="#FFFCF7"/>
+  <rect x="94" y="96" width="452" height="182" rx="22" fill="#D9B89E"/>
+  <circle cx="208" cy="188" r="58" fill="#1F4F41"/>
+  <circle cx="336" cy="188" r="58" fill="#AA5A39"/>
+  <circle cx="464" cy="188" r="58" fill="#111111"/>
+  <rect x="94" y="308" width="452" height="204" rx="22" fill="#F2E7D7"/>
+  <path d="M130 364H314" stroke="#111111" stroke-width="7" stroke-linecap="round"/>
+  <path d="M130 401H448" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M130 436H398" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M430 343C455 327 487 327 510 344C524 355 532 374 529 392C525 413 507 430 486 438C458 448 423 442 403 421C381 398 402 361 430 343Z" fill="#1F4F41"/>
+  <path d="M110 539C183 516 256 504 331 505C410 506 479 519 534 548" stroke="#AA5A39" stroke-width="6" stroke-linecap="round"/>
+  <text x="96" y="606" fill="#111111" font-family="Arial, sans-serif" font-size="28" font-weight="700">placeholder post / lokálni ľudia</text>
+</svg>

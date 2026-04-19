@@ -1,0 +1,23 @@
+<svg width="1200" height="960" viewBox="0 0 1200 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="960" rx="52" fill="#EFE7DB"/>
+  <rect x="68" y="82" width="1064" height="796" rx="42" fill="#FCFAF5"/>
+  <rect x="106" y="120" width="988" height="720" rx="34" fill="#F2E7D7"/>
+  <path d="M106 292C215 242 325 217 436 217C547 217 647 254 750 300C848 343 939 370 1094 330V840H106V292Z" fill="#D9B89E"/>
+  <path d="M106 390C209 334 328 307 449 307C571 307 677 350 774 403C868 454 958 482 1094 448V840H106V390Z" fill="#2E5A4E"/>
+  <path d="M106 528C229 489 312 492 415 532C523 574 624 646 757 653C881 660 977 612 1094 585V840H106V528Z" fill="#1D1D1D"/>
+  <rect x="214" y="222" width="252" height="148" rx="20" fill="#FFF7ED"/>
+  <rect x="490" y="188" width="196" height="182" rx="20" fill="#FFF7ED"/>
+  <rect x="716" y="250" width="278" height="120" rx="20" fill="#FFF7ED"/>
+  <path d="M242 278C282 248 336 242 382 249C409 252 436 261 438 286C440 310 420 330 396 339C350 356 293 349 257 319C244 308 233 293 242 278Z" fill="#AA5A39"/>
+  <path d="M535 224C573 203 616 204 647 223C671 238 684 267 678 295C673 320 654 343 629 355C595 372 553 371 524 352C486 326 488 251 535 224Z" fill="#1F4F41"/>
+  <path d="M779 291C832 254 904 247 958 279C973 289 987 304 988 323C989 350 962 367 938 375C883 392 819 390 778 358C758 343 755 307 779 291Z" fill="#111111"/>
+  <path d="M170 686C312 596 437 569 573 592C664 607 747 642 835 667C921 692 1005 704 1074 662" stroke="#FFF9F1" stroke-width="7" stroke-linecap="round" stroke-dasharray="16 18"/>
+  <path d="M201 142C311 109 463 115 571 173" stroke="#111111" stroke-width="6" stroke-linecap="round"/>
+  <path d="M643 730C752 757 862 750 973 695" stroke="#AA5A39" stroke-width="8" stroke-linecap="round"/>
+  <path d="M174 183L202 165L214 194" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M994 130L1018 145L996 162" stroke="#1F4F41" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M855 788C895 814 956 816 998 795" stroke="#111111" stroke-width="5" stroke-linecap="round"/>
+  <text x="170" y="146" fill="#111111" font-family="Arial, sans-serif" font-size="34" font-weight="700">placeholder foto</text>
+  <text x="847" y="118" fill="#1F4F41" font-family="Arial, sans-serif" font-size="30" font-weight="700">vymeň za reálny záber</text>
+  <text x="186" y="803" fill="#FFF9F1" font-family="Arial, sans-serif" font-size="32" font-weight="700">Miletička / trh / komunita / mesto</text>
+</svg>

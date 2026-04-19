@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="sk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Miletička.sk | Moderné mestské trhovisko v Bratislave</title>
+    <meta
+      name="description"
+      content="Miletička.sk predstavuje ikonické bratislavské trhovisko v modernom mestskom štýle. Objavte aktuality, lokálnych predávajúcich a možnosti prenájmu stánku."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Kalam:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="#top" aria-label="Miletička domov">Miletička</a>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Otvoriť menu"
+          >
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav class="site-nav" id="site-nav" aria-label="Hlavné menu">
+            <a href="#o-nas">O nás</a>
+            <a href="#aktuality">Aktuality</a>
+            <a href="#podujatia">Podujatia</a>
+            <a href="./predajcovia.html">Naši predajcovia</a>
+            <a href="./merch.html">Merch</a>
+            <a class="tray-cta tray-cta-nav" href="#registracia" aria-label="Zaregistrovať svoj stánok">
+              <img src="./assets/tray-register-stall.png" alt="Zaregistrujte svoj stánok" />
+            </a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero section">
+          <div class="container hero-layout">
+            <div class="hero-copy hero-copy-statement reveal">
+              <p class="hero-kicker">TRHOVISKO | BRATISLAVA | AUTENTICITA | VIBE</p>
+              <h1>NEZMENILA SA</h1>
+              <p class="hero-text hero-text-strong">
+                Miletička je stále rovnaká a takú ju milujeme.
+              </p>
+              <p class="hero-hand-note">mení sa len to, ako znie online</p>
+            </div>
+
+            <div class="hero-visual reveal">
+              <div class="hero-frame hero-photo-frame">
+                <img
+                  src="./assets/hero-real.png"
+                  alt="Titulná fotka Miletičky"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section updates-section" id="aktuality">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Aktuality</p>
+              <h2>ČO SA DEJE NA MILETIČKE</h2>
+              <p>
+                Program, novinky aj malé mestské momenty, ktoré držia trhovisko
+                v pohybe.
+              </p>
+            </div>
+            <div class="updates-grid" id="updates-grid"></div>
+          </div>
+        </section>
+
+        <section class="section events-section" id="podujatia">
+          <div class="container">
+            <div class="events-shell reveal">
+              <div class="band-layout">
+                <div>
+                  <p class="eyebrow">Podujatia & komunita</p>
+                  <h2>TRH, KTORÝ NEKONČÍ PRI NÁKUPE.</h2>
+                </div>
+                <p>
+                  Farmárske soboty, sezónne eventy, ochutnávky aj komunitné
+                  momenty, ktoré prepájajú trhovisko s mestom.
+                </p>
+              </div>
+
+              <div class="events-calendar" id="events-calendar"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section about-section" id="o-nas">
+          <div class="container about-layout">
+            <div class="about-copy reveal">
+              <p class="eyebrow">O Miletičke</p>
+              <h2>NEMENÍME MILETIČKU. LEN JEJ DÁVAME HLAS, KTORÝ SEDÍ DNEŠKU.</h2>
+              <p>
+                Miletička je miesto, kde sa stretáva tradícia s novou generáciou
+                návštevníkov. Ranné nákupy, susedské rozhovory, sezónne chute,
+                malé gastro spoty aj komunita ľudí, ktorí chcú zažiť Bratislavu
+                prirodzene a bez pózy.
+              </p>
+              <p>
+                Preto vizuál pracuje s ostrou typografiou, vysokým kontrastom,
+                kyslými farebnými akcentmi a ručne písanými detailmi. Online
+                komunikácia má byť rovnako živá, lokálna a sebavedomá ako
+                samotný trh.
+              </p>
+            </div>
+
+            <div class="about-panel reveal">
+              <div class="about-card">
+                <span class="hand-note note-top">autenticita, vibe</span>
+                <ul class="feature-list">
+                  <li>
+                    <strong>Ľudia a príbehy</strong>
+                    <span>predávajúci, zákazníci, susedia a mestské postavy</span>
+                  </li>
+                  <li>
+                    <strong>Jedlo a produkty</strong>
+                    <span>ovocie, zelenina, remeslo, chute a drobný chaos trhu</span>
+                  </li>
+                  <li>
+                    <strong>Mestský kontext</strong>
+                    <span>Bratislava, komunita, kultúra a prirodzený denný rytmus</span>
+                  </li>
+                </ul>
+                <div class="stat-row">
+                  <div class="stat-card">
+                    <strong>Nie sterilná</strong>
+                    <span>živá, surová, skutočná</span>
+                  </div>
+                  <div class="stat-card">
+                    <strong>Nie retro kulisa</strong>
+                    <span>ikonický trh pre dnešné mesto</span>
+                  </div>
+                </div>
+                <span class="hand-note note-bottom">staré srdce, nový hlas</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section instagram-section">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Sociálne siete</p>
+              <h2>SOCIÁLNE SIETE</h2>
+              <p>
+                Výber z Instagramu Miletičky. Reálne posty, reálni ľudia a
+                komunikácia, ktorá zostáva lokálna, živá a prirodzená.
+              </p>
+            </div>
+            <div class="instagram-grid" id="instagram-grid"></div>
+          </div>
+        </section>
+
+        <section class="section cta-section" id="registracia">
+          <div class="container reveal">
+            <div class="cta-card">
+              <div class="cta-copy">
+                <p class="eyebrow">Pre predajcov</p>
+                <h2>ZAREGISTRUJTE SI STÁNOK.</h2>
+                <p>
+                  Predávajte na jednom z najikonickejších mestských trhov v
+                  Bratislave a oslovte komunitu, ktorá hľadá kvalitu, lokálnosť
+                  a autentický kontakt.
+                </p>
+              </div>
+              <a class="tray-cta tray-cta-large" href="mailto:info@mileticka.sk" aria-label="Zaregistrovať svoj stánok">
+                <img src="./assets/tray-register-stall.png" alt="Zaregistrujte svoj stánok" />
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-layout">
+          <div>
+            <a class="brand footer-brand" href="#top">Miletička.sk</a>
+            <p>Ikonické bratislavské trhovisko s novou energiou.</p>
+          </div>
+          <div class="footer-links">
+            <a href="#o-nas">O nás</a>
+            <a href="#aktuality">Aktuality</a>
+            <a href="#podujatia">Podujatia</a>
+            <a href="./predajcovia.html">Naši predajcovia</a>
+            <a href="./merch.html">Merch</a>
+            <a href="#registracia">Registrácia stánku</a>
+            <a href="https://instagram.com" target="_blank" rel="noreferrer"
+              >Instagram</a
+            >
+            <a href="mailto:info@mileticka.sk">Kontakt</a>
+          </div>
+          <p class="footer-copy">© <span id="year"></span> Miletička.sk</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
